@@ -5,3 +5,5 @@ Ideally these backend APIs should NOT or need NOT know who is using them. These 
 All our APIs will be deployed multiple environments - Dev, Test, Stage and Prod. We will have one API Gateway in each region - one in N. Virginia and another in Scotland/Ireland (TBD). Our APIs should be promoted to each env after thorough testing.
 
 Our API implementations can be any language but they have to be VERY performant. If written in Java, it has to be a Java executable from JDK17. Otherwise, we will be paying more money to AWS for the serverless code execution.
+
+Every API should be properly documented, preferably with OpenAPI.
