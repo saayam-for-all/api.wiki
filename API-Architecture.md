@@ -1,5 +1,7 @@
 # Saayam REST-API Architecture
 
+![Saayam_API_Architecture](https://github.com/user-attachments/assets/b0af8d65-5002-4a87-8952-95aa3f0982e0)
+
 ## API Guidelines
 
 * Every **GET API** should support **pagination** to ensure that only the required data is fetched and sent to the client. Data fetching can be controlled using the JDBC API to manage the volume of data retrieved. APIs should avoid overloading the client with excessive data to prevent performance issues.
