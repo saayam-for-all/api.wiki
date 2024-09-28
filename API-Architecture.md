@@ -9,6 +9,7 @@
 ## Other Important Guidelines
 
 * No one should use generic database queries such as SELECT * FROM <tablename>, especially since the database will contain millions or billions of records. Micro-services should implement strict controls over the data being queried to ensure efficient data management and reduce strain on the system.
+* We may need a lambda function that is invoked at every successful login event that collects user’s device information and also location information and stores these details in our database. This information will be used for our fraud detection.
 
 ## AWS API Gateway
 
