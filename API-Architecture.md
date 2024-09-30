@@ -1,6 +1,6 @@
 # Saayam REST-API Architecture
 
-![Saayam_API_Architecture](https://github.com/user-attachments/assets/b0af8d65-5002-4a87-8952-95aa3f0982e0)
+![Saayam_API_Architecture](https://github.com/user-attachments/assets/e6c29588-65d5-4a6e-85c9-bbcff30d450d)
 
 ## API Guidelines
 
