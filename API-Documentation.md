@@ -4,7 +4,7 @@
 **Status**: Implementation Complete(✅) **|** Implementation In Progress(☑️)
 | Status | API | METHOD | Backend-Service (Owner/Contact) | User-Group Access | Client Feature | Short Description | Assignor (web-app + mobile-app) | Assignee |
 | :---: | --- | :---: | :---: | :---: | :---: | --- |:---: | :---: |
-|  | [/volunteer-promotion-wizard/terms](#/volunteer-promotion-wizard/terms) | GET | Volunteers () | ALL | Volunteer Promotion Wizard (Step-1) | To get the consent provided by a user | Rajesh Mahendran + Prakhar Seth/Parth Barot |  Meena (https://github.com/orgs/saayam-for-all/projects/7/views/5?pane=issue&itemId=76513614&issue=saayam-for-all%7Cvolunteer%7C9)| 
+|  | [/volunteer-promotion-wizard/terms](#/volunteer-promotion-wizard/terms) | GET | Volunteers () | ALL | Volunteer Promotion Wizard (Step-1) | To get the consent provided by a user | Rajesh Mahendran + Prakhar Seth/Parth Barot |  Meena | 
 |  | [/volunteer-promotion-wizard/terms](#/volunteer-promotion-wizard/terms) | POST | Volunteers () | ALL | Volunteer Promotion Wizard (Step-1) | To update the government id provided by a user | Vamsi Bulusu + Prakhar Seth/Parth Barot | Meena |
 |  | [/volunteer-promotion-wizard/gov-id](#/volunteer-promotion-wizard/gov-id) | GET | Volunteers () | ALL | Volunteer Promotion Wizard (Step-2) | To get the government id uploaded by a user | Rajesh Mahendran + Prakhar Seth/Parth Barot |  | 
 |  | [/volunteer-promotion-wizard/gov-id](#/volunteer-promotion-wizard/gov-id) | POST | Volunteers () | ALL | Volunteer Promotion Wizard (Step-2) | To update the government id provided by a user | Vamsi Bulusu + Prakhar Seth/Parth Barot |  |
