@@ -20,7 +20,7 @@
 |  | [/profile/personal-info](#/profile/organization-details) | POST | Volunteers () | ALL | Profile Section(Organization Details) | To update the organization details of a user | Deepika/Deekshita + Ashan Deen |  |
 |  | [/profile/notification-status](#/profile/notification-status) | GET | Volunteers () | ALL | Profile Section(Notification Status) | To get the notification status of a user | Deepika/Deekshita + Ashan Deen |  |
 |  | [/profile/notification-status](#/profile/notification-status) | POST | Volunteers () | ALL | Profile Section(Notification Status) | To update the notification status of a user | Deepika/Deekshita + Ashan Deen |  |
-|  | [/dashboard/my-requests](#/dashboard/my-requests) | GET | Request () | ALL | Dashboard Page(My Requests) | To get the requests created by a user | Gaurav/Deekshita + Rashmi |  |
+|  | [/dashboard/my-requests](#/dashboard/my-requests) | GET | Request () | ALL | Dashboard Page(My Requests) | To get the requests created by a user | Gaurav/Deekshita + Rashmi | Riya Uchagaonkar |
 |  | [/dashboard/other-requests](#/dashboard/other-requests) | GET | Request () | ALL | Dashboard Page(Other Requests) | To get the other requests | Gaurav/Deekshita + Rashmi |  |
 |  | [/dashboard/managed-requests](#/dashboard/managed-requests) | GET | Request () | ALL | Dashboard Page(Managed Requests) | To get the managed requests | Gaurav/Deekshita + Rashmi |  |
 |  | [/dashboard/requests/{request-id}/description](#/dashboard/requests/{request-id}/description) | GET | Request () | ALL | Dashboard Page -> Click on any request id | To get the description of a particular request-id | Gaurav/Deekshita + Rashmi |  |
