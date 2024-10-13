@@ -47,3 +47,166 @@
 ### POST
 * **Request**: Json object containing all the availability time windows and calamity check-box status of a user
 * **Description**: Calls volunteer micro-service with the received json object
+
+# Implementation steps followed for skills api:
+* Command to get JWT token -
+```
+aws cognito-idp admin-initiate-auth --user-pool-id <USER_POOL_ID> --client-id <CLIENT_ID> --auth-flow ADMIN_NO_SRP_AUTH --auth-parameters USERNAME=<EMAIL>,PASSWORD=<PASSWORD>
+```
+### GET - Method:
+#### 1. Method Request:
+* In `Authorization`, select cognito authorizer
+* In `Request validator`, select appropriate validation option(`None` in this case)
+
+#### 2. Integration Request: 
+* Used below **`Mapping Template`**
+```json
+{
+  "httpMethod": "$context.httpMethod",
+  "cognitoEmail": "$context.authorizer.claims['email']",
+  "cognitoGroups": "$context.authorizer.claims['cognito:groups']"
+}
+```
+
+#### 3. Integration Response:
+* Used below **`Mapping Template`**
+```javascript
+#set($inputRoot = $input.path('$'))
+#set($context.responseOverride.status = $inputRoot.statusCode)
+$input.json('$')
+```
+
+### POST - Method:
+#### 1. Method Request:
+* In `Authorization`, select cognito authorizer
+* In `Request validator`, select appropriate validation option(`Validate body` in this case)
+* Used below Model for **`Request-body`**
+```json
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "CheckedCategoriesModel",
+  "type": "object",
+  "properties": {
+    "checkedCategories": {
+      "type": "object",
+      "description": "A required object for checked categories",
+      "additionalProperties": {
+        "type": "object",
+        "description": "Subcategories can have nested objects"
+      }
+    }
+  },
+  "required": [
+    "checkedCategories"
+  ]
+}
+```
+
+#### 2. Integration Request:
+* Used below **`Mapping Template`**
+```json
+{
+  "httpMethod": "$context.httpMethod",
+  "cognitoEmail": "$context.authorizer.claims['email']",
+  "cognitoGroups": "$context.authorizer.claims['cognito:groups']",
+  "body": $input.body
+}
+```
+
+#### 3. Integration Response:
+* Used below **`Mapping Template`**
+```javascript
+#set($inputRoot = $input.path('$'))
+#set($context.responseOverride.status = $inputRoot.statusCode)
+$input.json('$')
+```
+
+### Lambda Function Should Handle All Types Of Methods(GET,POST,...) If Possible:
+```javascript
+export const handler = async (event) => {
+    try {
+        console.log("Event: ", JSON.stringify(event, null, 2));
+
+        // Extract variables from the event object
+        const httpMethod = event.httpMethod;
+        const cognitoEmail = event.cognitoEmail;
+        const cognitoGroups = event.cognitoGroups;
+        const body = event.body;
+
+        // Initialize response structure
+        const response = {
+            "statusCode": 200,
+            "data": ""
+        };
+
+        // Handle GET method
+        if (httpMethod === "GET") {
+            // Check if necessary variables are available
+            if (!cognitoEmail) {
+                response.statusCode = 400;
+                response.data = {
+                    error: "Missing required cognitoEmail."
+                };
+                return response;
+            }
+
+            // Mock data processing for GET
+            const data = {
+                message: `Will send the user-email (${cognitoEmail}) to volunteer microservice and get the user skills data`,
+                groups: `You belong to groups: ${cognitoGroups}`
+            };
+
+            // Return success response
+            response.data = data;
+            return response;
+        }
+        // Handle POST method
+        else if (httpMethod === "POST") {
+            if (!body || !cognitoEmail) {
+                response.statusCode = 400;
+                response.data = {
+                    error: "Missing request body or cognitoEmail."
+                };
+                return response;
+            }
+
+            if (!body.hasOwnProperty("notify")) {
+                response.statusCode = 400;
+                response.data = {
+                    error: "Missing the notify field"
+                };
+                return response;
+            }
+
+            // Mock data processing for POST
+            const result = {
+                requestBody: body,
+                message: `Will send the user-email (${cognitoEmail}) and above requestBody to volunteer microservice to update the user skills data`,
+                groups: `You belong to groups: ${cognitoGroups}`
+            };
+
+            // Return success response
+            response.data = result;
+            return response;
+        }
+        // Handle unsupported methods
+        else {
+            response.statusCode = 405;
+            response.data = {
+                error: `Method ${httpMethod} not allowed.`
+            };
+            return response;
+        }
+    }
+    // General error handling
+    catch (error) {
+        console.error("Error processing request: ", error);
+        return {
+            "statusCode": 500,
+            "data": {
+                error: "Internal server error."
+            }
+        };
+    }
+};
+```
