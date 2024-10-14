@@ -101,6 +101,9 @@ $input.json('$')
   ]
 }
 ```
+* **References:** 
+  - https://docs.aws.amazon.com/apigateway/latest/developerguide/models-mappings-models.html
+  - https://docs.aws.amazon.com/apigateway/latest/developerguide/rest-api-develop-models-mapping-examples.html
 
 #### 2. Integration Request:
 * Used below **`Mapping Template`**
@@ -112,6 +115,9 @@ $input.json('$')
   "body": $input.body
 }
 ```
+* **References:** 
+  - https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-mapping-template-reference.html
+  - https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html?icmpid=apigateway_console
 
 #### 3. Integration Response:
 * Used below **`Mapping Template`**
@@ -120,6 +126,12 @@ $input.json('$')
 #set($context.responseOverride.status = $inputRoot.statusCode)
 $input.json('$')
 ```
+* **References:** 
+  - https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-override-request-response-examples.html
+  - https://repost.aws/knowledge-center/api-gateway-status-codes-rest-api
+  - https://kennbrodhagen.net/2016/03/09/how-to-return-a-custom-error-object-and-status-code-from-api-gateway-with-lambda/
+  - https://ncoughlin.com/posts/aws-pass-errors-from-lambda-to-api-gateway
+  - https://docs.aws.amazon.com/apigateway/latest/developerguide/handle-errors-in-lambda-integration.html
 
 ### Lambda Function Should Handle All Types Of Methods(GET,POST,...) If Possible:
 ```javascript
