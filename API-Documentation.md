@@ -17,7 +17,7 @@
 | ☑️ | [/profile/basic-info](#/profile/basic-info) | POST | Volunteers () | ALL | Profile Section(Your Profile) | To update the profile information of a user | Deepika/Deekshita + Ashan Deen | Himanshu Rathi |
 | ☑️ | [/profile/personal-info](#/profile/personal-info) | GET | Volunteers () | ALL | Profile Section(Personal Information) | To get the personal information of a user | Deepika/Deekshita + Ashan Deen | Himanshu Rathi  |
 | ☑️ | [/profile/personal-info](#/profile/personal-info) | POST | Volunteers () | ALL | Profile Section(Personal Information) | To update the personal information of a user | Deepika/Deekshita + Ashan Deen | Himanshu Rathi  |
-|  | [/profile/organization-details](#/profile/organization-details) | GET | Volunteers () | ALL | Profile Section(Organization Details) | To get the organization details of a user | Deepika/Deekshita + Ashan Deen |  |
+| ☑️ | [/profile/organization-details](#/profile/organization-details) | GET | Volunteers () | ALL | Profile Section(Organization Details) | To get the organization details of a user | Deepika/Deekshita + Ashan Deen | Jason Felix |
 |  | [/profile/personal-info](#/profile/organization-details) | POST | Volunteers () | ALL | Profile Section(Organization Details) | To update the organization details of a user | Deepika/Deekshita + Ashan Deen |  |
 |  | [/profile/notification-status](#/profile/notification-status) | GET | Volunteers () | ALL | Profile Section(Notification Status) | To get the notification status of a user | Deepika/Deekshita + Ashan Deen |  |
 |  | [/profile/notification-status](#/profile/notification-status) | POST | Volunteers () | ALL | Profile Section(Notification Status) | To update the notification status of a user | Deepika/Deekshita + Ashan Deen |  |
