@@ -28,7 +28,7 @@
 |  | [/dashboard/requests/{request-id}/description](#/dashboard/requests/{request-id}/description) | POST | Request () | ALL | Dashboard Page -> Click on any request id | User can edit description | Gaurav/Deekshita + Rashmi |  |
 |  | [/dashboard/requests/{request-id}/comments](#/dashboard/requests/{request-id}/comments) | GET | Request () | ALL | Dashboard Page -> Click on any request id | To get the comments associated with that request | Gaurav/Deekshita + Rashmi |  |
 |  | [/dashboard/requests/{request-id}/comments](#/dashboard/requests/{request-id}/comments) | POST | Request () | ALL | Dashboard Page -> Click on any request id | User can submit a new comment | Gaurav/Deekshita + Rashmi |  |
-|  | [/help-request](#/help-request) | POST | Request () | ALL | Dashboard Page -> Create Help Request -> Submit | User can submit a new help request | Gaurav/Mounika + Prakhar Seth |  |
+|  | [/help-request](#/help-request) | POST | Request () | ALL | Dashboard Page -> Create Help Request -> Submit | User can submit a new help request | Gaurav/Mounika + Prakhar Seth | Mounika |
 |  | [/notifications](#/notifications) | GET | Request () | ALL | Dashboard Page -> Notification Icon | To get the notifications associated with a user | Bhavesh Sidhwani + Parth Barot |  |
 
 # API Documentation
