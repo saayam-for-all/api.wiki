@@ -4,9 +4,8 @@
 **Status**: Implementation Complete(✅) **|** Implementation In Progress(☑️)
 | Status | API | METHOD | Backend-Service (Owner/Contact) | User-Group Access | Client Feature | Short Description | Assignor (web-app + mobile-app) | Assignee |
 | :---: | --- | :---: | :---: | :---: | :---: | --- |:---: | :---: |
-| ☑️ | [/volunteers/{userId}](#/volunteer-promotion-wizard/terms) | GET | Volunteers (Meena) | ALL | Volunteer Promotion Wizard (Step-1) | To get the consent provided by a user | Rajesh Mahendran + Prakhar Seth/Parth Barot |  Meena | 
-| ☑️ | [/volunteers/createvolunteer](#/volunteer-promotion-wizard/terms) | POST | Volunteers (Meena) | ALL | Volunteer Promotion Wizard (Step-1) | To update the consent provided by a user | Vamsi Bulusu + Prakhar Seth/Parth Barot | Meena |
-| ☑️ | [/volunteers/updatevolunteer](#/volunteer-promotion-wizard/terms) | PUT | Volunteers (Meena) | ALL | Volunteer Promotion Wizard (Step-1) | To update the consent provided by a user | Vamsi Bulusu + Prakhar Seth/Parth Barot | Meena |
+|  | [/volunteer-promotion-wizard/terms](#/volunteer-promotion-wizard/terms) | GET | Volunteers (Meena) | ALL | Volunteer Promotion Wizard (Step-1) | To get the consent provided by a user | Vamsi Bulusu + Prakhar Seth/Parth Barot | |
+|  | [/volunteer-promotion-wizard/terms](#/volunteer-promotion-wizard/terms) | POST | Volunteers (Meena) | ALL | Volunteer Promotion Wizard (Step-1) | To update the consent provided by a user | Vamsi Bulusu + Prakhar Seth/Parth Barot | |
 |  | [/volunteer-promotion-wizard/gov-id](#/volunteer-promotion-wizard/gov-id) | GET | Volunteers () | ALL | Volunteer Promotion Wizard (Step-2) | To get the government id uploaded by a user | Rajesh Mahendran + Prakhar Seth/Parth Barot |  | 
 |  | [/volunteer-promotion-wizard/gov-id](#/volunteer-promotion-wizard/gov-id) | POST | Volunteers () | ALL | Volunteer Promotion Wizard (Step-2) | To update the government id provided by a user | Vamsi Bulusu + Prakhar Seth/Parth Barot |  |
 | ☑️ | [/volunteer-promotion-wizard/skills](#/volunteer-promotion-wizard/skills) | GET | Volunteers () | ALL | Volunteer Promotion Wizard (Step-3) | To get the total list of available skills | Sai Revanth Tummala + Prakhar Seth/Parth Barot | Sai Revanth Tummala | 
