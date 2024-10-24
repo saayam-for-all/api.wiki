@@ -1,5 +1,17 @@
 # Saayam REST-API Documentation
 
+# API Team Status
+|Active Members| 10/25/24 |
+| :---: | :---: |
+|Riya||
+|Himanshu Rathi||
+|Aarati||
+|Jason||
+|Mounika||
+|Thanmayee Akula Ramesh||
+|Aakash Ramachandran||
+|-|-|
+
 # API List
 **Status**: Implementation Complete(✅) **|** Implementation In Progress(☑️)
 | Status | API | METHOD | Backend-Service (Owner/Contact) | User-Group Access | Client Feature | Short Description | Assignor (web-app + mobile-app) | Assignee |
