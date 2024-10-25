@@ -3,13 +3,13 @@
 # API Team Status
 |Active Members| 10/25/24 |
 | :---: | :---: |
-|Riya||
-|Himanshu Rathi||
-|Aarati||
-|Jason||
-|Mounika||
-|Thanmayee Akula Ramesh||
-|Aakash Ramachandran||
+|Riya|Completed local development(asked to share demo video again)|
+|Himanshu Rathi|-|
+|Aarati|-|
+|Jason|-|
+|Mounika|Getting some error in Lambda functionality and will be checking that|
+|Thanmayee Akula Ramesh|(new member)checking online resources|
+|Aakash Ramachandran|(new member)checking online resources|
 |-|-|
 
 # API List
