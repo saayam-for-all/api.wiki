@@ -1,16 +1,16 @@
 # Saayam REST-API Documentation
 
 # API Team Status
-|Active Members| 10/25/24 |
-| :---: | :---: |
-|Riya|Completed local development(asked to share demo video again)|
-|Himanshu Rathi|-|
-|Aarati|-|
-|Jason|-|
-|Mounika|Getting some error in Lambda functionality and will be checking that|
-|Thanmayee Akula Ramesh|(new member)checking online resources|
-|Aakash Ramachandran|(new member)checking online resources|
-|-|-|
+|Active Members| 11/01/24 | 10/25/24 |
+| :---: | :---: | :---: |
+|Riya|Done with the token authorization part and need to work on lambda functions|Completed local development(asked to share demo video again)|
+|Himanshu Rathi|-|-|
+|Aarati|-|-|
+|Jason|Need to check whether organization details are required for MVP|-|
+|Mounika|Done with the create help request api|Getting some error in Lambda functionality and will be checking that|
+|Thanmayee Akula Ramesh|-|(new member)checking online resources|
+|Aakash Ramachandran|-|(new member)checking online resources|
+|-|-|-|
 
 # API List
 **Status**: Implementation Complete(✅) **|** Implementation In Progress(☑️)
