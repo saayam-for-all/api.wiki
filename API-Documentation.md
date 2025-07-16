@@ -13,52 +13,113 @@
 |-|-|-|
 
 # API List
+
 **Status**: Implementation Complete(✅) **|** Implementation In Progress(☑️)
+
+## Request Details
+
 | Status | API | METHOD | Backend-Service (Owner/Contact) | User-Group Access | Client Feature | Short Description | Assignor (web-app + mobile-app) | Assignee |
 | :---: | --- | :---: | :---: | :---: | :---: | --- |:---: | :---: |
-|  | [/volunteers/terms](#/volunteers/terms) | GET | Volunteers (Meena) | ALL | Volunteer Promotion Wizard (Step-1) | To get the consent provided by a user | Vamsi Bulusu + Prakhar Seth/Parth Barot | |
-|  | [/volunteers/terms](#/volunteers/terms) | POST | Volunteers (Meena) | ALL | Volunteer Promotion Wizard (Step-1) | To update the consent provided by a user | Vamsi Bulusu + Prakhar Seth/Parth Barot | |
-|  | [/volunteers/gov-id](#/volunteers/gov-id) | GET | Volunteers (Meena) | ALL | Volunteer Promotion Wizard (Step-2) | To get the government id uploaded by a user | Rajesh Mahendran + Prakhar Seth/Parth Barot |  | 
-|  | [/volunteers/gov-id](#/volunteers/gov-id) | POST | Volunteers (Meena) | ALL | Volunteer Promotion Wizard (Step-2) | To update the government id provided by a user | Vamsi Bulusu + Prakhar Seth/Parth Barot |  |
-| ☑️ | [/volunteers/skills](#/volunteers/skills) | GET | Volunteers () | ALL | Volunteer Promotion Wizard (Step-3) | To get the total list of available skills | Sai Revanth Tummala + Prakhar Seth/Parth Barot | Sai Revanth Tummala | 
-| ☑️ | [/volunteers/skills](#/volunteers/skills) | POST | Volunteers () | ALL | Volunteer Promotion Wizard (Step-3) | To update the skills list selected by a user | Sai Revanth Tummala + Prakhar Seth/Parth Barot | Sai Revanth Tummala |
-|  | [/volunteers/availability](#/volunteers/availability) | GET | Volunteers () | ALL | Volunteer Promotion Wizard (Step-4) | To get the calamity check-box status and availability time windows already selected by the user | Sai Revanth Tummala + Prakhar Seth/Parth Barot | Rohan Eswara |
-|  | [/volunteers/availability](#/volunteers/availability) | POST | Volunteers () | ALL | Volunteer Promotion Wizard (Step-4) | To update the calamity check-box status and availability time windows of a user | Sai Revanth Tummala + Prakhar Seth/Parth Barot | Rohan Eswara |
-| ☑️ | [/profile/basic-info](#/profile/basic-info) | GET | Volunteers () | ALL | Profile Section(Your Profile) | To get the profile information of a user | Deepika/Deekshita + Ashan Deen | Himanshu Rathi |
-| ☑️ | [/profile/basic-info](#/profile/basic-info) | POST | Volunteers () | ALL | Profile Section(Your Profile) | To update the profile information of a user | Deepika/Deekshita + Ashan Deen | Himanshu Rathi |
-| ☑️ | [/profile/personal-info](#/profile/personal-info) | GET | Volunteers () | ALL | Profile Section(Personal Information) | To get the personal information of a user | Deepika/Deekshita + Ashan Deen | Himanshu Rathi  |
-| ☑️ | [/profile/personal-info](#/profile/personal-info) | POST | Volunteers () | ALL | Profile Section(Personal Information) | To update the personal information of a user | Deepika/Deekshita + Ashan Deen | Himanshu Rathi  |
-| ☑️ | [/profile/organization-details](#/profile/organization-details) | GET | Volunteers () | ALL | Profile Section(Organization Details) | To get the organization details of a user | Deepika/Deekshita + Ashan Deen | Jason Felix |
-|  | [/profile/personal-info](#/profile/organization-details) | POST | Volunteers () | ALL | Profile Section(Organization Details) | To update the organization details of a user | Deepika/Deekshita + Ashan Deen |  |
-|  | [/profile/notification-status](#/profile/notification-status) | GET | Volunteers () | ALL | Profile Section(Notification Status) | To get the notification status of a user | Deepika/Deekshita + Ashan Deen |  |
-|  | [/profile/notification-status](#/profile/notification-status) | POST | Volunteers () | ALL | Profile Section(Notification Status) | To update the notification status of a user | Deepika/Deekshita + Ashan Deen |  |
-| ☑️ | [/dashboard/my-requests](#/dashboard/my-requests) | GET | Request () | ALL | Dashboard Page(My Requests) | To get the requests created by a user | Gaurav/Deekshita + Rashmi | Riya Uchagaonkar |
-|  | [/dashboard/other-requests](#/dashboard/other-requests) | GET | Request () | ALL | Dashboard Page(Other Requests) | To get the other requests | Gaurav/Deekshita + Rashmi |  |
-|  | [/dashboard/managed-requests](#/dashboard/managed-requests) | GET | Request () | ALL | Dashboard Page(Managed Requests) | To get the managed requests | Gaurav/Deekshita + Rashmi |  |
-|  | [/dashboard/requests/{request-id}/description](#/dashboard/requests/{request-id}/description) | GET | Request () | ALL | Dashboard Page -> Click on any request id | To get the description of a particular request-id | Gaurav/Deekshita + Rashmi |  |
-|  | [/dashboard/requests/{request-id}/description](#/dashboard/requests/{request-id}/description) | POST | Request () | ALL | Dashboard Page -> Click on any request id | User can edit description | Gaurav/Deekshita + Rashmi |  |
-|  | [/dashboard/requests/{request-id}/comments](#/dashboard/requests/{request-id}/comments) | GET | Request () | ALL | Dashboard Page -> Click on any request id | To get the comments associated with that request | Gaurav/Deekshita + Rashmi |  |
-|  | [/dashboard/requests/{request-id}/comments](#/dashboard/requests/{request-id}/comments) | POST | Request () | ALL | Dashboard Page -> Click on any request id | User can submit a new comment | Gaurav/Deekshita + Rashmi |  |
-|  | [/help-request](#/help-request) | POST | Request () | ALL | Dashboard Page -> Create Help Request -> Submit | User can submit a new help request | Gaurav/Mounika + Prakhar Seth | Mounika |
-|  | [/notifications](#/notifications) | GET | Request () | ALL | Dashboard Page -> Notification Icon | To get the notifications associated with a user | Bhavesh Sidhwani + Parth Barot |  |
+|  | [/requests/v0.0.1/record/{request_id}](#get-request-details) | GET | Requests | ALL | Request Details | Get Request Details | | |
+|  | [/requests/v0.0.1/record/{request_id}](#update-request-details) | PUT | Requests | ALL | Request Details | Update Request Details | | |
+|  | [/requests/v0.0.1/record/{request_id}/comments](#get-comments) | GET | Requests | ALL | Comments | Get Comments | | |
+|  | [/requests/v0.0.1/record/{request_id}/comments](#update-comments) | PUT | Requests | ALL | Comments | Update Comments | | |
+|  | [[/ml/v0.0.1/record/{request_id}/emergencyContact](#get-emergency-contact) | GET | ML | ALL | Emergency Contact | Get Emergency Contact (country=US) | | |
+|  | [/mobileapp/genai/v0.0.1/generate_answer](#fetch-more-information) | POST | GenAI | ALL | AI Integration | Fetch More Information - Available as REST API & integrated with webapp/mobileapp | | |
+|  | [/volunteers/v0.0.1/record/{request_id}/](#get-available-volunteers) | GET | Volunteers | ALL | Volunteer Management | Get list of available Volunteers | | |
+|  | [/volunteers/v0.0.1/record/{request_id}/](#get-assigned-volunteers) | GET | Volunteers | ALL | Volunteer Management | Get already assigned volunteers | | |
+|  | [/volunteers/v0.0.1/record/{request_id}/](#update-assigned-volunteers) | PUT | Volunteers | ALL | Volunteer Management | Update assigned volunteers | | |
+|  | [/volunteerorgs/v0.0.1/record/{request_id}/organizations](#get-volunteer-organizations) | GET | Volunteer Organizations | ALL | Organization Management | Get Volunteer Organizations | | |
+|  | [/volunteerorgs/v0.0.1/record/{request_id}/organizations](#update-volunteer-organizations) | PUT | Volunteer Organizations | ALL | Organization Management | Update Volunteer Organizations | | |
+|  | [/volunteers/v0.01/getAssignedVolunteer/{request_id}](#get-assigned-volunteer-edit) | GET | Volunteers | ALL | Request Edit | Get Assigned Volunteer for 'Edit request' | | |
 
+## Create Help Request
+
+| Status | API | METHOD | Backend-Service (Owner/Contact) | User-Group Access | Client Feature | Short Description | Assignor (web-app + mobile-app) | Assignee |
+| :---: | --- | :---: | :---: | :---: | :---: | --- |:---: | :---: |
+|  | [/ml/v0.0.1/timeBasedFraudDetection](#time-based-fraud-detection) | GET | ML | ALL | Fraud Detection | Time based fraud detection | | |
+|  | [/requests/v0.0.1/help-request](#create-help-request) | POST | Requests | ALL | Help Request | Create help request | | |
+
+## Dashboard
+
+| Status | API | METHOD | Backend-Service (Owner/Contact) | User-Group Access | Client Feature | Short Description | Assignor (web-app + mobile-app) | Assignee |
+| :---: | --- | :---: | :---: | :---: | :---: | --- |:---: | :---: |
+|  | [/requests/v0.0.1/get-requests](#get-user-help-requests) | GET | Requests | ALL | Dashboard | Get user's help requests | | |
+|  | [/requests/v0.0.1/managed-requests](#get-managed-help-requests) | GET | Requests | ALL | Dashboard | Get managed help requests | | |
+|  | [/volunteer/v0.01/isAddressFilled](#get-address-flag) | GET | Volunteers | ALL | Profile | Get if user has filled address flag | | |
+|  | [/Volunteer/v0.01/getProfilePic](#get-profile-picture) | GET | Volunteers | ALL | Profile | Get Profile Picture | | |
+|  | [/volunteer/v0.0.1/getUserId](#get-user-id-from-email) | POST | Volunteers | ALL | User Management | Get User Id from email | | |
+
+## Volunteer
+
+| Status | API | METHOD | Backend-Service (Owner/Contact) | User-Group Access | Client Feature | Short Description | Assignor (web-app + mobile-app) | Assignee |
+| :---: | --- | :---: | :---: | :---: | :---: | --- |:---: | :---: |
+|  | [/0.0.1/users](#user-creation-get) | GET | Users | ALL | User Management | User Creation (From Volunteer micro list) | | |
+|  | [/0.0.1/users](#user-creation-post) | POST | Users | ALL | User Management | User Creation | | |
+|  | [/0.0.1/users](#user-creation-pagination) | GET | Users | ALL | User Management | User Creation With Pagination (?page=1&size=10) | | |
+|  | [/0.0.1/users/profile](#get-user-profile) | GET | Users | ALL | Profile | Get User using Profile | | |
+|  | [/0.0.1/users/profile/{userId}](#update-user-profile) | POST | Users | ALL | Profile | Update User Profile using userId | | |
+|  | [/0.0.1/users/profile/{userId}](#get-user-profile-by-id) | PUT | Users | ALL | Profile | Get User profile using userid | | |
+
+## Volunteer Wizard
+
+| Status | API | METHOD | Backend-Service (Owner/Contact) | User-Group Access | Client Feature | Short Description | Assignor (web-app + mobile-app) | Assignee |
+| :---: | --- | :---: | :---: | :---: | :---: | --- |:---: | :---: |
+|  | [/0.0.1/volunteers/createvolunteer](#volunteer-creation) | POST | Volunteers | ALL | Volunteer Wizard | Volunteer Creation | | |
+|  | [/0.0.1/volunteers/updatevolunteer](#volunteer-update) | PUT | Volunteers | ALL | Volunteer Wizard | Update Volunteer | | |
+|  | [/0.0.1/volunteers/updatestep1](#volunteer-step1) | PUT | Volunteers | ALL | Volunteer Wizard | Volunteer Step 1 | | |
+|  | [/0.0.1/volunteers/updatestep2](#volunteer-step2) | PUT | Volunteers | ALL | Volunteer Wizard | Volunteer Step 2 | | |
+|  | [/0.0.1/volunteers/updatestep3](#volunteer-step3) | PUT | Volunteers | ALL | Volunteer Wizard | Volunteer Step 3 | | |
+|  | [/0.0.1/volunteers/updatestep4](#volunteer-step4) | PUT | Volunteers | ALL | Volunteer Wizard | Volunteer Step 4 | | |
+|  | [/volunteer/v0.0.1/getStep](#get-steps-completed) | GET | Volunteers | ALL | Volunteer Wizard | Get number of steps completed in the volunteer wizard | | |
+|  | [/volunteer/v0.0.1/uploadGovtId](#upload-volunteer-id) | POST | Volunteers | ALL | Volunteer Wizard | Upload volunteer ID docs to S3 | | |
+
+## Notifications
+
+| Status | API | METHOD | Backend-Service (Owner/Contact) | User-Group Access | Client Feature | Short Description | Assignor (web-app + mobile-app) | Assignee |
+| :---: | --- | :---: | :---: | :---: | :---: | --- |:---: | :---: |
+|  | [/volunteer/v0.0.1/getVolunteerMatch](#get-volunteer-match-notification) | GET | Volunteers | ALL | Notifications | Get volunteer match notification to volunteer | | |
+|  | [/volunteer/v0.0.1/saveAcceptance](#save-volunteer-acceptance) | POST | Volunteers | ALL | Notifications | Save volunteer acceptance of match | | |
+|  | [/volunteer/v0.0.1/getAssignedVolunteer](#get-assignment-notification) | GET | Volunteers | ALL | Notifications | Send volunteer assignment notification to user/beneficiary | | |
+|  | [/request/v0.0.1/getRequestCreated](#get-request-created-notification) | GET | Requests | ALL | Notifications | Send request created notification to the User | | |
+
+## Profile
+
+| Status | API | METHOD | Backend-Service (Owner/Contact) | User-Group Access | Client Feature | Short Description | Assignor (web-app + mobile-app) | Assignee |
+| :---: | --- | :---: | :---: | :---: | :---: | --- |:---: | :---: |
+|  | [/volunteer/v0.0.1/updateGovtId](#update-volunteer-id) | PUT | Volunteers | ALL | Profile | Update volunteer ID docs to S3 | | |
+|  | [/volunteer/v0.0.1/getSkills](#get-volunteer-skills) | GET | Volunteers | ALL | Profile | Get volunteer skills | | |
+|  | [/volunteer/v0.0.1/updateSkills](#update-volunteer-skills) | PUT | Volunteers | ALL | Profile | Update volunteer skills | | |
+|  | [/volunteer/v0.0.1/getAvailability](#get-volunteer-availability) | GET | Volunteers | ALL | Profile | Get volunteer availability | | |
+|  | [/volunteer/v0.0.1/updateAvailability](#update-volunteer-availability) | PUT | Volunteers | ALL | Profile | Update volunteer availability | | |
+|  | [/volunteer/v0.0.1/getPreferences](#get-user-preferences) | GET | Volunteers | ALL | Profile | Get user preferences | | |
+|  | [/volunteer/v0.0.1/addPreferences](#add-user-preferences) | POST | Volunteers | ALL | Profile | Add user preferences | | |
+|  | [/volunteer/v0.0.1/updatePreferences](#update-user-preferences) | PUT | Volunteers | ALL | Profile | Update user preferences | | |
+|  | [/volunteer/v0.0.1/uploadProfilePic](#add-profile-picture) | POST | Volunteers | ALL | Profile | Add Profile picture | | |
+|  | [/volunteer/v0.0.1/getPicture](#get-profile-picture-profile) | GET | Volunteers | ALL | Profile | Get profile picture | | |
+|  | [/volunteer/v0.0.1/updatePicture](#update-profile-picture) | PUT | Volunteers | ALL | Profile | Update profile picture | | |
+|  | [/volunteer/v0.0.1/getPersonalinfo](#get-personal-information) | GET | Volunteers | ALL | Profile | Get Personal Information | | |
+|  | [/volunteer/v0.0.1/updatePersonalinfo](#update-personal-information) | PUT | Volunteers | ALL | Profile | Update Personal Information | | |
+|  | [/volunteer/v0.0.1/getOrgdetails](#get-organisation-details) | GET | Volunteers | ALL | Profile | Get Organisation Details | | |
+|  | [/volunteer/v0.0.1/updateOrgdetails](#update-organisation-details) | PUT | Volunteers | ALL | Profile | Update Organisation Details | | |
+|  | [/volunteer/v0.0.1/updateProfile](#update-your-profile) | PUT | Volunteers | ALL | Profile | Update Your Profile (Profile info) | | |
 # API Documentation
 
-## /volunteers/skills <a id='/volunteers/skills'></a>
+## /volunteer/v0.0.1/getSkills <a id='/volunteer/v0.0.1/getSkills'></a>
 ### GET
-* **Response**: Json object containing all the available skills list
-* **Description**: Returns the json object received from volunteer micro-service
+* **Response**: JSON object containing the available skills list
+* **Description**: Returns the JSON object received from the volunteer micro-service
 ### POST
-* **Request**: Json object which has the user selected skills
-* **Description**: Calls volunteer micro-service with the received json object
+* **Request**: JSON object that has the user's selected skills
+* **Description**: Calls the volunteer micro-service with the received JSON object
 
-## /volunteers/availability <a id='/volunteers/availability'></a>
+## /volunteer/v0.0.1/updateSkills <a id='/volunteer/v0.0.1/updateSkills'></a>
 ### GET
-* **Response**: Json object containing all the availability time windows and calamity check-box status of a user
-* **Description**: Returns the json object received from volunteer micro-service
+* **Response**: JSON object containing all the availability time windows and calamity check-box status of a user
+* **Description**: Returns the JSON object received from the volunteer micro-service
 ### POST
-* **Request**: Json object containing all the availability time windows and calamity check-box status of a user
-* **Description**: Calls volunteer micro-service with the received json object
+* **Request**: JSON object containing all the availability time windows and calamity check-box status of a user
+* **Description**: Calls the volunteer micro-service with the received JSON object
 
 # Implementation steps followed for skills api:
 * Command to get JWT token -
