@@ -25,7 +25,7 @@
 |  | [/requests/v0.0.1/record/{request_id}/comments](#get-comments) | GET | Requests | ALL | Comments | Get Comments | | |
 |  | [/requests/v0.0.1/record/{request_id}/comments](#update-comments) | PUT | Requests | ALL | Comments | Update Comments | | |
 |  | [[/ml/v0.0.1/record/{request_id}/emergencyContact](#get-emergency-contact) | GET | ML | ALL | Emergency Contact | Get Emergency Contact (country=US) | | |
-|  | [/mobileapp/genai/v0.0.1/generate_answer](#fetch-more-information) | POST | GenAI | ALL | AI Integration | Fetch More Information - Available as REST API & integrated with webapp/mobileapp | | |
+| ✅ | [/mobileapp/genai/v0.0.1/generate_answer](#fetch-more-information) | POST | GenAI | ALL | AI Integration | Fetch More Information - Available as REST API & integrated with webapp/mobileapp | | |
 |  | [/volunteers/v0.0.1/record/{request_id}/](#get-available-volunteers) | GET | Volunteers | ALL | Volunteer Management | Get list of available Volunteers | | |
 |  | [/volunteers/v0.0.1/record/{request_id}/](#get-assigned-volunteers) | GET | Volunteers | ALL | Volunteer Management | Get already assigned volunteers | | |
 |  | [/volunteers/v0.0.1/record/{request_id}/](#update-assigned-volunteers) | PUT | Volunteers | ALL | Volunteer Management | Update assigned volunteers | | |
@@ -54,8 +54,8 @@
 
 | Status | API | METHOD | Backend-Service (Owner/Contact) | User-Group Access | Client Feature | Short Description | Assignor (web-app + mobile-app) | Assignee |
 | :---: | --- | :---: | :---: | :---: | :---: | --- |:---: | :---: |
-|  | [/0.0.1/users](#user-creation-get) | GET | Users | ALL | User Management | User Creation (From Volunteer micro list) | | |
-|  | [/0.0.1/users](#user-creation-post) | POST | Users | ALL | User Management | User Creation | | |
+| ✅ | [/0.0.1/users](#user-creation-get) | GET | Users | ALL | User Management | User Creation (From Volunteer micro list) | | |
+| ✅ | [/0.0.1/users](#user-creation-post) | POST | Users | ALL | User Management | User Creation | | |
 |  | [/0.0.1/users](#user-creation-pagination) | GET | Users | ALL | User Management | User Creation With Pagination (?page=1&size=10) | | |
 |  | [/0.0.1/users/profile](#get-user-profile) | GET | Users | ALL | Profile | Get User using Profile | | |
 |  | [/0.0.1/users/profile/{userId}](#update-user-profile) | POST | Users | ALL | Profile | Update User Profile using userId | | |
