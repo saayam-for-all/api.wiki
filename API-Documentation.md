@@ -12,7 +12,7 @@
 |  | [/requests/v0.0.1/record/{request_id}](#update-request-details) | PUT | Requests | ALL | Request Details | Update Request Details | | |
 |  | [/requests/v0.0.1/record/{request_id}/comments](#get-comments) | GET | Requests | ALL | Comments | Get Comments | | |
 |  | [/requests/v0.0.1/record/{request_id}/comments](#update-comments) | PUT | Requests | ALL | Comments | Update Comments | | |
-|  | [[/ml/v0.0.1/record/{request_id}/emergencyContact](#get-emergency-contact) | GET | ML | ALL | Emergency Contact | Get Emergency Contact (country=US) | | |
+|  | [/ml/v0.0.1/record/{request_id}/emergencyContact](#get-emergency-contact) | GET | ML | ALL | Emergency Contact | Get Emergency Contact (country=US) | | |
 | ✅ | [/mobileapp/genai/v0.0.1/generate_answer](#fetch-more-information) | POST | GenAI | ALL | AI Integration | Fetch More Information - Available as REST API & integrated with webapp/mobileapp | | |
 |  | [/volunteers/v0.0.1/record/{request_id}/](#get-available-volunteers) | GET | Volunteers | ALL | Volunteer Management | Get list of available Volunteers | | |
 |  | [/volunteers/v0.0.1/record/{request_id}/](#get-assigned-volunteers) | GET | Volunteers | ALL | Volunteer Management | Get already assigned volunteers | | |
